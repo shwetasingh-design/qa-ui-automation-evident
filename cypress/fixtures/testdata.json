@@ -1,0 +1,16 @@
+{
+    "email": "shweta@evident.capital",
+    "password": "Evident@01",
+    "pollTitle":"A company provides skill improvement training to its employees",
+    "pollShortDescription": "Multiple Choice Questions",
+    "pollLongDescription": "Multiple Choice Questions to get an Insight of customer data",
+    "Question1":"Have you heard about our new product/service?",
+    "QuestionDescription1":"Product service widely used",
+    "Question2":"Is app intuitive?",
+    "QuestionDescription2":"UI design plays a huge role in making an app intuitive",
+    "option1":"Yes",
+    "option2":"No",
+    "option3":"NA",
+    "assetDesciption":"Asset Updated as a part of UI automation"
+
+  }
